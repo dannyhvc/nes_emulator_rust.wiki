@@ -1,0 +1,1 @@
+Welcome to the nes_emulator_rust which is under construction
